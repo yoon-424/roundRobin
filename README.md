@@ -54,22 +54,35 @@ The executable will be run with the command: __./rr <input.txt> [quantum value] 
 __Sample Inputs & Outputs__
 
 __Sample Input 1__
+
 input4.txt
+
 1,11
+
 13,20
+
 4,35
+
 1,1
 
 __Sample Output 1__
+
 ./rr input4.txt
+
 35.00 18.25 12.75
 
 __Sample Input 2__
+
 test1.txt
+
 0,23
+
 7,54
+
 0,17
 
 __Sample Output 2__
+
 ./rr test1.txt
+
 68.00 36.67 7.67
